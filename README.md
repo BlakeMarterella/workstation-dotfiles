@@ -1,13 +1,14 @@
 # workstation-dotfiles
 
-Personal dotfiles managed with [yadm](https://yadm.io). Bootstrapped automatically by [workstation-cc](https://github.com/marterella/workstation-cc).
+Personal dotfiles managed with [yadm](https://yadm.io). Bootstrapped automatically by [workstation-cc](https://github.com/BlakeMarterella/workstation-cc).
 
 ## Dotfiles
 
 | File | Description | Version | Updated |
 |---|---|---|---|
-| [`.vimrc`](.vimrc) | Vim configuration | 0.1.0 | 2026-04-08 |
+| [`.vimrc`](.vimrc) | Vim configuration | 0.2.0 | 2026-04-14 |
 | [`.tmux.conf`](.tmux.conf) | tmux configuration | 0.1.0 | 2026-04-08 |
+| [`.yadm/bootstrap`](.yadm/bootstrap) | Post-clone bootstrap: installs vim-plug | 0.1.0 | 2026-04-14 |
 
 ## Bootstrap
 
@@ -21,7 +22,7 @@ brew install yadm
 # See https://yadm.io/docs/install
 
 # Clone this repo
-yadm clone https://github.com/marterella/workstation-dotfiles
+yadm clone https://github.com/BlakeMarterella/workstation-dotfiles
 ```
 
 ## Adding a dotfile

@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+# .yadm/bootstrap — run automatically by yadm after cloning dotfiles
+# Must be idempotent: safe to run multiple times.
+
+set -euo pipefail
+
+log() {
+    echo "[bootstrap] $*"
+}
+
+# ---------------------------------------------------------------------------
+# vim-plug
+# ---------------------------------------------------------------------------
+
+install_vim_plug() {
+    local plug_path="${HOME}/.vim/autoload/plug.vim"
+
+    if [[ -f "${plug_path}" ]]; then
+        log "vim-plug already installed — skipping."
+        return
+    fi
+
+    log "Installing vim-plug..."
+    curl -fLo "${plug_path}" --create-dirs \
+        https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+    log "vim-plug installed."
+}
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+install_vim_plug
+
+log "Bootstrap complete."
