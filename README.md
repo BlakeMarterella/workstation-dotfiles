@@ -6,8 +6,6 @@ Personal dotfiles managed with [yadm](https://yadm.io). Bootstrapped automatical
 
 | File | Description | Version | Updated |
 |---|---|---|---|
-| [`.vimrc`](.vimrc) | Vim configuration | 0.2.0 | 2026-04-14 |
-| [`.tmux.conf`](.tmux.conf) | tmux configuration | 0.1.0 | 2026-04-08 |
 | [`.yadm/bootstrap`](.yadm/bootstrap) | Post-clone bootstrap: installs vim-plug | 0.1.0 | 2026-04-14 |
 
 ## Bootstrap
